@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mubarak | DevOps & Cloud Engineer | Blockchain Enthusiast</title>
+
+    <!-- Google fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <meta name="theme-color" content="#0b1220" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <a href="#" class="logo">Mubarak<span class="accent">.</span></a>
+          <p class="role">DevOps & Cloud Engineer • Blockchain Enthusiast</p>
+        </div>
+
+        <div class="nav-and-controls">
+          <nav class="nav">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <div class="controls">
+            <button
+              id="theme-toggle"
+              class="icon-btn"
+              aria-label="Toggle theme"
+            >
+              🌓
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1 id="hero-title">Hi — I’m Mubarak.</h1>
+            <p class="lead">
+              I build reliable cloud infrastructure, automation, and blockchain
+              tooling. I specialize in AWS, CI/CD, Docker, and NodeOps.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="#projects">See my work</a>
+              <a class="btn ghost" href="#contact">Hire / Contact</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Current focus card">
+            <!-- Use YOUR image here (either hosted on lovable or local asset). 
+               Option A: Keep the external url to the Lovable image (quick).
+               Option B: Download to assets/profile.jpg and update the src. -->
+            <div class="profile">
+              <img
+                id="profile-img"
+                src="https://wireshark.lovable.app/_next/image?url=%2Fimages%2Fprofile.jpg&w=384&q=75"
+                alt="Mubarak profile photo"
+              />
+            </div>
+
+            <div class="card-body">
+              <h3>Current focus</h3>
+              <p>
+                DevOps automation, EC2/containers, and affordable cloud infra
+                for growth-stage projects.
+              </p>
+              <p class="kpis">
+                <strong>5+</strong> Production apps •
+                <strong>2</strong> Blockchain infra
+              </p>
+              <a class="small-link" href="#contact">Let's talk →</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="about container">
+        <h2>About me</h2>
+        <p>
+          I’m a DevOps & Cloud engineer with a focus on automation, reliability,
+          and Web3 infrastructure. I enjoy creating CI/CD pipelines,
+          containerizing apps, and deploying scalable services on AWS.
+        </p>
+        <ul class="skills" aria-label="skills list">
+          <li>AWS (EC2, S3, Route53)</li>
+          <li>Docker & Containers</li>
+          <li>NGINX, systemd</li>
+          <li>GitHub Actions / CI</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="projects container">
+        <h2>Selected Projects</h2>
+
+        <div class="grid">
+          <article class="project">
+            <h3>AWS EC2 Automation</h3>
+            <p>
+              Automated deployment pipeline that updates EC2-hosted static sites
+              via GitHub Actions (SSH runner).
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>Dockerized Node API</h3>
+            <p>
+              Containerized Node service with systemd + Nginx reverse proxy; CI
+              runs tests and pushes images.
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>Blockchain Node Setup</h3>
+            <p>
+              Managed node provisioning, monitoring and backups for a
+              permissioned testnet.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact container">
+        <h2>Contact</h2>
+        <p>
+          Want me to build or operate your infra? Email me or send a quick
+          message.
+        </p>
+        <div class="contact-row">
+          <!-- Replace mailto with your real email if you prefer -->
+          <a class="btn" href="mailto:you@yourdomain.com">Email me</a>
+          <a
+            class="outline"
+            href="https://github.com/yourusername"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </div>
+        <p class="footnote">
+          © <span id="year"></span> Mubarak — Built to be hosted anywhere.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>Made with ☕ & automation</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
